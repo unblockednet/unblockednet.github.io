@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Linux Setup for Chromebook</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+    header {
+      background: #333;
+      color: white;
+      padding: 10px 20px;
+    }
+    h1 {
+      margin: 0;
+    }
+    section {
+      background: white;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+    a.download {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 15px;
+      background: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    a.download:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📦 BoxScript</h1>
+</header>
+
+<section>
+  <h2>📦 What This Is</h2>
+  <p>This guide helps you install Linux on a Chromebook and run BoxScript, a script that installs Flatpak, system tools, and a monitoring service, and a unblocked browser.</p>
+</section>
+
+<section>
+  <h2>💻 Installing Linux on a Chromebook</h2>
+  <ol>
+    <li>Enable <strong>Linux (Beta)</strong> from Chromebook settings under Chrome OS settings.</li>
+    <li>Make sure you're connected to a <strong>home network</strong> — Some networks may block this install.</li>
+    <li>When prompted, choose the <strong>largest possible disk size</strong> for your Linux partition. prob 40gb.</li>
+        <li>Theres a short install process but make sure your hostname or username is your name, or at least identifiable, mostly clicking yes.</li>
+    <li>Once installed, open the <strong>Terminal from the apps and hit the penguin icon.</strong app from your App Center.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>⚙️ Running the Setup Script</h2>
+  <ol>
+    <li>Open Terminal and run:
+            <pre><code>curl -O https://yourdomain.com/setup.sh</code></pre>
+      <pre><code>chmod +x setup.sh</code></pre>
+      <pre><code>sudo ./setup.sh</code></pre>
+    </li>
+    <li>The script will install Flatpak, system tools, and a unblocked browser.</li>
+  </ol>
+</section>
+
+<section>
+
+
+<section>
+  <h2>📥 Download the Setup Script</h2>
+  <p>Click below to download the full setup script:</p>
+  <a class="download" href="setup.sh" download>Download setup.sh</a>
+</section>
+
+</body>
+</html>
+
